@@ -254,3 +254,7 @@ Teknoloji değişir, diller eskir, framework'ler ölür; ancak prensipler yaşar
 ` Trabzon, TÜRKİYE ` // ` Orijinal Kaynak: Rabia Yılmaz `
 
 </div>
+
+<p align="center">
+  <sub>Design by <strong>Arat Dynamics</strong></sub>
+</p>
